@@ -20,7 +20,7 @@ class Post extends Model
         );
     }
 
-    public function catagoria(): BelongsTo{
+    public function categoria(): BelongsTo{
         return $this->belongsTo(Categoria::class);
     }
 }

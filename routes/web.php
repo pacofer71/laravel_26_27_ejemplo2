@@ -9,3 +9,4 @@ Route::get('/', function () {
 });
 Route::resource('categorias', CategoriaController::class)->except('show');
 Route::resource('posts', PostController::class);
+Route::patch('posts1/{post}', [PostController::class, 'updateEstado'])->name('posts.update1');
